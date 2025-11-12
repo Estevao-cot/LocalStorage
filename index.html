@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <menu>
+            <a id="botao">loremm</a>
+            <a id="botao">loremm</a>
+            <a id="botao">loremm</a>
+            <a id="botao">loremm</a>
+            <a id="botao">loremm</a>
+
+            <label class="switch">
+                <input type="checkbox" class="dark-mode-toggle">
+                <span class="slider round"></span>
+            </label>
+        </menu>
+        <main>
+            <div class="cards">
+                <div class="card-grid" onclick="abrir()">
+
+                </div>
+                <div class="card-grid" onclick="abrir()">
+
+                </div>
+                <div class="card-grid" onclick="abrir()">
+
+                </div>
+                <div class="card-grid" onclick="abrir()">
+
+                </div>
+                <div class="card-grid" onclick="abrir()">
+
+                </div>
+                <div class="card-grid" onclick="abrir()">
+
+                </div>
+                <div class="card-grid" onclick="abrir()">
+
+                </div>
+                <div class="card-grid" onclick="abrir()">
+
+                </div>
+            </div>
+            <div id="caixaModal" class="modal">
+                <div class="textoModal">
+                    <form class="form-grid" action="home.html" method="get">
+                        <label for="nome">Nome</label>
+                        <input type="text" placeholder="Seu nome" id="nome">
+
+                        <label for="endereco">Endereço</label>
+                        <input type="text" placeholder="Seu endereço" id="endereco">
+
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" placeholder="(31)99999-9999" id="telefone" oninput="mascara_telefone()"
+                            maxlength="15">
+
+                        <label for="cpf">CPF</label>
+                        <input type="text" placeholder="123.456.789-01" id="cpf" oninput="mascara_cpf()" maxlength="14">
+
+                        <label for="idade">Idade</label>
+                        <input type="text" placeholder="Insira sua idade" id="idade" maxlength="2">
+
+                        <label for="rg">RG</label>
+                        <input type="text" placeholder="12.345.678" id="rg" oninput="mascara_rg()" maxlength="10">
+
+                        <a href="home.html">
+                        <button onclick="enviarInformacoes()" type="submit">Enviar</button>
+                        </a>
+
+                    </form>
+
+                    <span class="fechar" onclick="fechar()">&times;</span>
+                    <p id="texto"></p>
+                </div>
+            </div>
+            <div class="footer"></div>
+        
+           
+        </main>
+</body>
+
+</html>
